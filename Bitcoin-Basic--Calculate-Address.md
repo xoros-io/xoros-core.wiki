@@ -1,0 +1,20 @@
+Generate a random private key:
+EDCC6224FEE390A57C76C13A9BECC9502A6F3B1BF6F72B6ED11B83A0F0E3E9FC
+
+Derive the public key from it:
+04F3DF70315E569BBF9FB427DA65E60CE2E3660EA83EC8A8523DA4DE6901F7988E9E460CD594F27C9F6007A277820F3C1D8BB8485E1FCA38F37BCF9DC1A2DFA2A0
+
+Pass it through the sha256 function, then the ripemd160 function :
+C0CBEC6E4B3F537A68F64F65B68998158E211B92
+Add 00 to the begining.
+
+It is called “network byte” and means we are on Bitcoin main network.
+00C0CBEC6E4B3F537A68F64F65B68998158E211B92
+
+Then take the four first bytes of the sha256 hash of the sha256 hash of this word and append it to the end.
+# The hash from which you take the first four bytes
+B4AE3A0DCF1AAD584327FDB0974BBCBE3E19C2A6A2F9A29D7303C3A0D526910F
+# The result
+00C0CBEC6E4B3F537A68F64F65B68998158E211B92B4AE3A0D
+Then base58check encode it :
+1JaR2gwbg2vFvgHvshaL61HmCitaCGaBgQ
