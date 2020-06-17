@@ -1,0 +1,1 @@
+This is wiki homepage for Xoros Core wiki.
